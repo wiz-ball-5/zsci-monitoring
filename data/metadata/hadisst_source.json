@@ -1,22 +1,22 @@
 {
   "source": "Met Office HadISST1",
   "url": "https://www.metoffice.gov.uk/hadobs/hadisst/data/HadISST_sst.nc.gz",
-  "downloaded_utc": "2026-11-13T00:41:00.710519+00:00",
+  "downloaded_utc": "2026-12-13T08:10:40.182951+00:00",
   "download_headers": {
-    "etag": "\"e822ba0-65f46d3524e80\"",
-    "last_modified": "Mon, 02 Nov 2026 08:20:58 GMT",
-    "content_length": "243411872"
+    "etag": "\"e84373f-661c931145200\"",
+    "last_modified": "Fri, 04 Dec 2026 06:43:20 GMT",
+    "content_length": "243545919"
   },
-  "compressed_sha256": "eb0a402520ec4a9f0089a0c5471d7a04e4fc83dbdcb5e2d624de9fcd60670d45",
-  "netcdf_sha256": "c1d70311fc9a680a0debbe12a0b4ce303b0a43eac7be239287dd15544a645635",
+  "compressed_sha256": "8d57b740e25cbe2dc6e576b1defb0c3f96625e65542988ea36f46d0c2cc536b8",
+  "netcdf_sha256": "e4f154aceebbdf5457a76ec0e500a801c1022908cc2521c51b85a2013ada1fdf",
   "first_time": "1870-01-16T11:59:59.505615234",
-  "latest_time": "2026-09-16T00:00:00.000000000",
+  "latest_time": "2026-10-16T12:00:00.000000000",
   "variables": [
     "time_bnds",
     "sst"
   ],
   "dimensions": {
-    "time": 1881,
+    "time": 1882,
     "nv": 2,
     "latitude": 180,
     "longitude": 360
